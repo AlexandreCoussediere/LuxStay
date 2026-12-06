@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxStay – Hôtel de Luxe & Événements d'Exception</title>
+    <meta name="description" content="Découvrez LuxStay, un hôtel de luxe alliant élégance, confort et service d'exception. Chambres, services, galerie et contact.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo"><a href="#accueil">Lux<span>Stay</span></a></div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-label">
+                <span class="menu-burger"></span><span class="menu-burger"></span><span class="menu-burger"></span>
+            </label>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#a-propos">À propos</a></li>
+                    <li><a href="#chambres">Chambres</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary nav-btn">Réserver</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <h1 class="hero-title">L'élégance au cœur de votre séjour</h1>
+            <p class="hero-subtitle">Un refuge d'exception où le raffinement rencontre le confort absolu. Vivez une expérience inoubliable au sein de notre établissement.</p>
+            <a href="#chambres" class="btn btn-secondary">Découvrir nos chambres</a>
+        </div>
+    </section>
+
+    <section class="a-propos" id="a-propos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">À propos</h2>
+                <p class="section-intro">L'art de recevoir, réinventé</p>
+            </div>
+            <div class="a-propos-grid">
+                <div class="a-propos-content">
+                    <h3>Notre histoire</h3>
+                    <p>Fondé en 2010, LuxStay est né d'une vision simple : créer un lieu où le temps semble s'arrêter, où chaque détail est pensé pour le bien-être de nos invités. Situé dans un bâtiment historique entièrement rénové, notre hôtel allie le charme de l'architecture classique au design contemporain le plus raffiné.</p>
+                    <h3>Notre concept</h3>
+                    <p>Chez LuxStay, nous croyons que le luxe réside dans les attentions. Du accueil personnalisé à la literie haut de gamme, en passant par notre spa primé et notre restaurant gastronomique, chaque instant de votre séjour est conçu pour dépasser vos attentes.</p>
+                    <h3>Votre expérience</h3>
+                    <p>Que vous voyagiez pour affaires ou pour le plaisir, notre équipe dévouée est à votre disposition 24h/24 pour orchestrer votre séjour sur mesure. Découvrez le véritable sens de l'hospitalité de luxe.</p>
+                </div>
+                <div class="a-propos-image">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hall d'accueil élégant de l'hôtel LuxStay">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chambres" id="chambres">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos Chambres & Suites</h2>
+                <p class="section-intro">Le confort réinventé pour chaque voyageur</p>
+            </div>
+            <div class="chambres-grid">
+                <article class="chambre-card">
+                    <div class="chambre-image"><img src="https://images.unsplash.com/photo-1631049035777-f990f55956b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chambre Standard LuxStay"></div>
+                    <div class="chambre-content">
+                        <h3 class="chambre-nom">Chambre Standard</h3>
+                        <p class="chambre-desc">Confort et élégance pour un séjour agréable. Lit king-size, salle de bain en marbre, vue sur la cour intérieure.</p>
+                        <span class="chambre-prix">120 €<span class="chambre-prix-nuit">/nuit</span></span>
+                        <a href="#contact" class="btn btn-outline chambre-btn">Découvrir</a>
+                    </div>
+                </article>
+                <article class="chambre-card chambre-card--featured">
+                    <div class="chambre-image"><img src="https://images.unsplash.com/photo-1618548605007-2a9a05b37096?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chambre Deluxe LuxStay"></div>
+                    <div class="chambre-content">
+                        <span class="chambre-badge">Populaire</span>
+                        <h3 class="chambre-nom">Chambre Deluxe</h3>
+                        <p class="chambre-desc">Espace raffiné avec coin salon, baignoire profonde et vue panoramique sur la ville. Lit king-size et produits d'accueil de luxe.</p>
+                        <span class="chambre-prix">180 €<span class="chambre-prix-nuit">/nuit</span></span>
+                        <a href="#contact" class="btn btn-outline chambre-btn">Découvrir</a>
+                    </div>
+                </article>
+                <article class="chambre-card">
+                    <div class="chambre-image"><img src="https://images.unsplash.com/photo-1590471872418-99569603c59e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Suite Prestige LuxStay"></div>
+                    <div class="chambre-content">
+                        <h3 class="chambre-nom">Suite Prestige</h3>
+                        <p class="chambre-desc">L'ultime expérience de luxe. Salon privé, terrasse avec jacuzzi, majordome dédié et vue imprenable sur le skyline.</p>
+                        <span class="chambre-prix">250 €<span class="chambre-prix-nuit">/nuit</span></span>
+                        <a href="#contact" class="btn btn-outline chambre-btn">Découvrir</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos Services</h2>
+                <p class="section-intro">Tout le confort d'un palace</p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6A15B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="7" x2="21" y2="7"></line><line x1="7" y1="4" x2="7" y2="22"></line><line x1="21" y1="4" x2="21" y2="22"></line></svg></div>
+                    <div class="service-content"><h3>Piscine</h3><p>Piscine intérieure chauffée ouverte toute l'année, avec espace détente et chaises longues.</p></div>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6A15B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h1a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M24 3v2a3 3 0 0 1-3 3H2a3 3 0 0 1-3-3V3z"></path><line x1="2" y1="3" x2="21" y2="3"></line><line x1="23" y1="13" x2="23" y2="16"></line><line x1="16" y1="13" x2="16" y2="16"></line><line x1="9" y1="13" x2="9" y2="16"></line><line x1="2" y1="13" x2="2" y2="16"></line></svg></div>
+                    <div class="service-content"><h3>Restaurant Gastronomique</h3><p>Cuisine étoilée signée par notre chef exécutif, avec des produits locaux et de saison.</p></div>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6A15B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h2v2H9z"></path><path d="M13 18h-6v-7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v7z"></path><path d="M1 14v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4z"></path><line x1="1" y1="14" x2="7" y2="20"></line><line x1="16" y1="14" x2="22" y2="20"></line></svg></div>
+                    <div class="service-content"><h3>Spa & Bien-être</h3><p>Soins du visage, massages relaxants et rituels de beauté dans un cadre apaisant.</p></div>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6A15B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"></line><path d="M17 17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2z"></path></svg></div>
+                    <div class="service-content"><h3>Salle de Sport</h3><p>Équipements de cardio-training et de musculation disponibles 24h/24.</p></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="galerie" id="galerie">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galerie</h2>
+                <p class="section-intro">Un aperçu de l'élégance LuxStay</p>
+            </div>
+            <div class="galerie-grid">
+                <div class="galerie-item"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hall de réception"><div class="galerie-overlay"><span class="galerie-label">Hall d'accueil</span></div></div>
+                <div class="galerie-item galerie-item--wide"><img src="https://images.unsplash.com/photo-1618548605007-2a9a05b37096?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Chambre Deluxe"><div class="galerie-overlay"><span class="galerie-label">Chambre Deluxe</span></div></div>
+                <div class="galerie-item"><img src="https://images.unsplash.com/photo-1590471872418-99569603c59e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Suite Prestige"><div class="galerie-overlay"><span class="galerie-label">Suite Prestige</span></div></div>
+                <div class="galerie-item galerie-item--tall"><img src="https://images.unsplash.com/photo-1544925571-9785e01f9410?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Restaurant"><div class="galerie-overlay"><span class="galerie-label">Restaurant</span></div></div>
+                <div class="galerie-item"><img src="https://images.unsplash.com/photo-1540033319145-f3ce4b996a3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Spa"><div class="galerie-overlay"><span class="galerie-label">Spa & Bien-être</span></div></div>
+                <div class="galerie-item"><img src="https://images.unsplash.com/photo-1532266127248-392d6f0e81a4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Salle de sport"><div class="galerie-overlay"><span class="galerie-label">Fitness Center</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">Contactez-nous</h2>
+                <p class="section-intro">Réservez votre séjour ou posez-nous une question.</p>
+                <div class="contact-details">
+                    <div class="contact-item"><span class="contact-label">Adresse</span><p>15 Avenue des Champs-Élysées, 75008 Paris, France</p></div>
+                    <div class="contact-item"><span class="contact-label">Téléphone</span><p>+33 1 40 20 30 40</p></div>
+                    <div class="contact-item"><span class="contact-label">E-mail</span><p>contact@luxstay.fr</p></div>
+                </div>
+                <div class="contact-social">
+                    <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.071 3.252.144 4.771 1.691 4.919 4.919.059 1.266.071 1.646.071 4.85s-.012 3.584-.071 4.85c-.144 3.252-1.691 4.771-4.919 4.919-1.266.059-1.646.071-4.85.071s-3.584-.012-4.85-.071-3.252-1.691-4.919-4.919c-.059-1.266-.071-1.646-.071-4.85s.012-3.584.071-4.85c.144-3.252 1.691-4.771 4.919-4.919 1.266-.059 1.646-.071 4.85-.071m0-2.163c-1.191 0-2.357.095-3.425.276-2.154.32-3.531 1.646-3.854 3.02-.342 1.481-.424 2.205-.424 4.138s.082 2.657.424 4.138c.323 1.374 1.7 2.7 3.854 3.02 1.068.18 2.234.276 3.425.276s2.357-.095 3.425-.276c2.154-.32 3.531-1.646 3.854-3.02.342-1.481.424-2.205.424-4.138s-.082-2.657-.424-4.138c-.323-1.374-1.7-2.7-3.854-3.02-1.068-.18-2.234-.276-3.425-.276zm0 3.678c-1.106 0-2.252.091-3.271.253-1.955.31-3.202 1.68-3.506 3.057-.281 1.31-.341 1.949-.341 3.73s.06 2.42.341 3.73c.304 1.377 1.551 2.747 3.506 3.057 1.019.162 2.165.253 3.271.253s2.252-.091 3.271-.253c1.955-.31 3.202-1.68 3.506-3.057.281-1.31.341-1.949.341-3.73s-.06-2.42-.341-3.73c-.304-1.377-1.551-2.747-3.506-3.057-1.019-.162-2.165-.253-3.271-.253zm0 5.248c-.906 0-1.843.071-2.676.197-1.68.243-2.739 1.316-2.972 2.382-.219 1.002-.265 1.489-.265 2.861s.046 1.859.265 2.861c.233 1.066 1.292 2.139 2.972 2.382.833.126 1.77.197 2.676.197s1.843-.071 2.676-.197c1.68-.243 2.739-1.316 2.972-2.382.219-1.002.265-1.489.265-2.861s-.046-1.859-.265-2.861c-.233-1.066-1.292-2.139-2.972-2.382-.833-.126-1.77-.197-2.676-.197zm4.49-1.69c0-.732-.06-1.463-.173-2.178-.24-1.532-.66-2.978-1.29-4.27-.149-.306-.38-.577-.68-.782s-.576-.35-.944-.479c-1.134-.399-2.181-.77-3.14-1.02-.604-.158-1.137-.25-1.6-.284-1.28-.093-2.092-.093-3.372 0-.463.034-.996.126-1.6.284-.959.25-2.006.621-3.14 1.02-.368-.129-.663-.282-.944-.479-.3-.205-.531-.476-.68-.782-.63 1.292-1.05 2.738-1.29 4.27-.113.715-.173 1.446-.173 2.178s.06 1.463.173 2.178c.24 1.532.66 2.978 1.29 4.27.149.306.38.577.68.782s.576.35.944.479c1.134.399 2.181.77 3.14 1.02.604.158 1.137.25 1.6.284 1.28.093 2.092.093 3.372 0 .463-.034.996-.126 1.6-.284-.959.25-2.006.621-3.14 1.02-.368-.129-.663-.282-.944-.479-.3-.205-.531-.476-.68-.782.63-1.292 1.05-2.738 1.29-4.27.113-.715.173-1.446.173-2.178zm-5.48 2.178c0-1.054.842-1.958 1.996-1.958 1.154 0 1.996.904 1.996 1.958s-.842 1.958-1.996 1.958c-1.154 0-1.996-.904-1.996-1.958z"/></svg></a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form" action="#" method="POST" aria-label="Formulaire de contact">
+                    <div class="form-group"><label for="nom">Nom complet</label><input type="text" id="nom" name="nom" placeholder="Jean Dupont" required></div>
+                    <div class="form-group"><label for="email">Adresse e-mail</label><input type="email" id="email" name="email" placeholder="jean@exemple.com" required></div>
+                    <div class="form-group"><label for="sujet">Sujet</label><input type="text" id="sujet" name="sujet" placeholder="Réservation, renseignement..." required></div>
+                    <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea></div>
+                    <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo"><a href="#accueil">Lux<span>Stay</span></a><p class="footer-tagline">L'art de l'hospitalité de luxe depuis 2010</p></div>
+            <nav class="footer-nav"><ul class="footer-nav-list"><li><a href="#accueil">Accueil</a></li><li><a href="#a-propos">À propos</a></li><li><a href="#chambres">Chambres</a></li><li><a href="#services">Services</a></li><li><a href="#galerie">Galerie</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+            <div class="footer-contact"><h4>Contact</h4><p>15 Avenue des Champs-Élysées<br>75008 Paris, France</p><p>+33 1 40 20 30 40</p><p>contact@luxstay.fr</p></div>
+            <div class="footer-bottom"><p>&copy; 2024 LuxStay. Tous droits réservés.</p></div>
+        </div>
+    </footer>
+</body>
+</html>
